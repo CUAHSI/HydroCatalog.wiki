@@ -9,5 +9,5 @@ Use:
 Tasks:
 * IsoMetadata for the Networks Table
 	* export to directory, expose as GI-Cat file service
-* Create ACCESSOR [GI-Cat develop,ment](http://zeus.pin.unifi.it/cgi-bin/twiki/view/GIcat/Development)
-	* details in the [gi-cat documentation ](http://zeus.pin.unifi.it_cgi-bin_twiki_view_GIcat_Development)
+* Create ACCESSOR [GI-Cat development](http://zeus.pin.unifi.it/cgi-bin/twiki/view/GIcat/Development)
+	* details in the [GI-Cat documentation ](http://zeus.pin.unifi.it_cgi-bin_twiki_view_GIcat_Development)
