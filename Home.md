@@ -10,10 +10,10 @@ The component of HIS are:
 In addition, this project will contains the base code for the Web Services. We will be requesting the code examples/donations from the existing community of developers for more examples.
 
 SubProjects:
-* [HIS Central](HisCentral) The code the harvests HIS web services, stores then and enables cross domain searching
-* [Generic Web Services](GenericWebServices)
+* HIS Central - The code the harvests HIS web services, stores then and enables cross domain searching
+* Generic Web Services
 * [HIS Services Monitoring](ServicesMonitoring)
 * Ontology
-* [Water Markup Language v 1.X](WaterML_1)
+* Water Markup Language v 1.X
 * [Web Services Testing](WebServicesTesting)
 * [Projects in the Sandbox](SandBox)
