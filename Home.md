@@ -1,7 +1,7 @@
 **Project Description**
 This project is the web services and the central catalog for the CUAHSI Hydrologic Information System (HIS) is an internet-based system for sharing hydrologic data.  See [http://his.cuahsi.org/](http://his.cuahsi.org/) for details. 
 
-![](Home_http://his.cuahsi.org/images/histriangle.jpg)
+![](http://his.cuahsi.org/images/histriangle.jpg)
 The component of HIS are:
 * HIS Central (THIS PROJECT) — contains copies of metadata which facilitates searches; works like a search engine, in that it harvests metadata from the data servers and allows it to be efficiently searched by the clients.
 * [HydroServer](url_http___HydroServer.codeplex.com_) — stores, organizes and publishes data; allows metadata to be harvested by HIS Central and data to be shared with clients.
