@@ -4,13 +4,13 @@ This project is the web services and the central catalog for the CUAHSI Hydrolog
 ![](http://his.cuahsi.org/images/histriangle.jpg)
 The component of HIS are:
 * HIS Central (THIS PROJECT) — contains copies of metadata which facilitates searches; works like a search engine, in that it harvests metadata from the data servers and allows it to be efficiently searched by the clients.
-* [HydroServer](url_http___HydroServer.codeplex.com_) — stores, organizes and publishes data; allows metadata to be harvested by HIS Central and data to be shared with clients.
-* Clients (such as [HydroDesktop](url_http___HydroDesktop.codeplex.com_)) — gives users a convenient interface to access data; retrieves metadata from HIS Central and retrieves data from HydroServers.
+* [HydroServer](http://hydroserver.codeplex.com) — stores, organizes and publishes data; allows metadata to be harvested by HIS Central and data to be shared with clients.
+* Clients (such as [HydroDesktop](http://hydrodesktop.codeplex.com_)) — gives users a convenient interface to access data; retrieves metadata from HIS Central and retrieves data from HydroServers.
 
 In addition, this project will contains the base code for the Web Services. We will be requesting the code examples/donations from the existing community of developers for more examples.
 
 SubProjects:
-* [HIS Central](-HisCentral) The code the harvests HIS web services, stores then and enables cross domain seraching
+* [HIS Central](HisCentral) The code the harvests HIS web services, stores then and enables cross domain searching
 * [Generic Web Services](GenericWebServices)
 * [HIS Services Monitoring](ServicesMonitoring)
 * Ontology
